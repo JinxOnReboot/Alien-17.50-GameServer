@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Alien Client">
+      <UniqueIdentifier>{2a95123d-8afc-464a-a144-bc5e1b4bd259}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Alien Client\Public">
+      <UniqueIdentifier>{12ccf323-ec61-43fd-9ca5-b42017765603}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Alien Client\Private">
+      <UniqueIdentifier>{bf8a8013-2503-4be0-ab66-20ff33e3ec13}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>Alien Client\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="Alien Client\Public\FortPlaylistAthena.h">
+      <Filter>Alien Client\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="Alien Client\Public\FortPlayerControllerAthena.h">
+      <Filter>Alien Client\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="Alien Client\Public\Client.h">
+      <Filter>Alien Client\Public</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>Alien Client\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="Alien Client\Private\dllmain.cpp">
+      <Filter>Alien Client\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="Alien Client\Private\Client.cpp">
+      <Filter>Alien Client\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="Alien Client\Private\hde64.cpp">
+      <Filter>Alien Client\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="Alien Client\Private\Hooking.cpp">
+      <Filter>Alien Client\Private</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Alien Client.rc" />
+  </ItemGroup>
+  <ItemGroup>
+
+
+
+</ItemGroup>
+</Project>
